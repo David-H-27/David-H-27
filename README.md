@@ -1,16 +1,87 @@
-## Hi there 👋
 
-<!--
-**David-H-27/David-H-27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm David Hering Ferreira
 
-Here are some ideas to get you started:
+### Junior Data Analyst | Management Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Porto, Portugal | Open to Work
+
+## About Me
+
+I am a Management graduate with specialized training in Data Analytics and a strong interest in transforming data into meaningful business insights.
+
+My background combines business knowledge with practical experience in data cleaning, exploratory data analysis, relational databases, data modelling and interactive dashboards.
+
+I am currently seeking my first opportunity as a Junior Data Analyst.
+
+## Technical Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-4D77CF?style=for-the-badge&logo=numpy&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+**Data Analytics:** Data Cleaning, EDA, ETL, Data Quality
+
+**Business Intelligence:** Data Modelling, Dashboards, KPIs, Data Visualization
+
+**Machine Learning:** Classification, Model Evaluation, Cross-validation
+
+## Featured Projects
+
+### COVID-19 & Population Mobility Analysis
+**Power BI | DAX | Power Query**
+
+- Integration and transformation of multiple data sources.
+- Dimensional data modelling using a star schema.
+- Development of two interactive dashboards.
+- Geographical and temporal analysis of population mobility data covering 135 countries.
+
+### Luxury Wheels - Car Rental Management System
+**Python | SQL | SQLite**
+
+- Development of a relational database with five tables.
+- SQL queries using JOINs, subqueries and aggregate functions.
+- Development of financial and operational KPIs.
+- Car rental management application with reporting features.
+
+### Sales Data Cleaning & Preprocessing
+**Python | Pandas**
+
+- Data cleaning and missing value treatment.
+- Recovery of malformed records and data validation.
+- Outlier detection using the IQR method.
+- Development of modular preprocessing functions.
+
+### Employee Churn Analysis
+**Python | Scikit-learn | Machine Learning**
+
+- Exploratory analysis of 10,000 observations and 22 variables.
+- Development and evaluation of three classification models.
+- Cross-validation and hyperparameter tuning.
+- Critical assessment of model performance and limitations.
+
+## Education
+
+**Data Analyst | Tokio School**
+- November 2025 - November 2026
+- 600-hour training programme
+- Completed, awaiting certification
+
+**Bachelor's Degree in Management | ISPGAYA**
+- 2022 - 2025
+
+## Languages
+
+- Portuguese - Native
+- English - C1
+- Spanish - A2
+- French - A1
+
+## Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/david-ferreira-a2aa37380/)
