@@ -33,7 +33,9 @@ I am currently seeking my first opportunity as a Junior Data Analyst.
 
 ## Featured Projects
 
-### COVID-19 & Population Mobility Analysis
+
+### [COVID-19 & Population Mobility Analysis](https://github.com/David-H-27/covid19-mobility-analysis)
+
 **Power BI | DAX | Power Query**
 
 - Integration and transformation of multiple data sources.
