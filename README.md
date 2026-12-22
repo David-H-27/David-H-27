@@ -43,13 +43,14 @@ I am currently seeking my first opportunity as a Junior Data Analyst.
 - Development of two interactive dashboards.
 - Geographical and temporal analysis of population mobility data covering 135 countries.
 
-### Luxury Wheels - Car Rental Management System
-**Python | SQL | SQLite**
+### [Luxury Wheels | Car Rental Management System](https://github.com/David-H-27/Luxury-Wheels-Car-Rental-Management-System)
 
-- Development of a relational database with five tables.
-- SQL queries using JOINs, subqueries and aggregate functions.
-- Development of financial and operational KPIs.
-- Car rental management application with reporting features.
+**Python | SQL | SQLite | Pandas | CustomTkinter**
+
+- Design and implementation of a relational database with five tables.
+- Development of SQL queries for data retrieval, manipulation and aggregation.
+- Development of an operational dashboard with four business KPIs and maintenance alerts.
+- Automated data processing and export to Excel and CSV.
 
 ### Sales Data Cleaning & Preprocessing
 **Python | Pandas**
