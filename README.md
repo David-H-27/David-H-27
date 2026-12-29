@@ -52,13 +52,14 @@ I am currently seeking my first opportunity as a Junior Data Analyst.
 - Development of an operational dashboard with four business KPIs and maintenance alerts.
 - Automated data processing and export to Excel and CSV.
 
-### Sales Data Cleaning & Preprocessing
-**Python | Pandas**
+### [Sales Data Cleaning & Preprocessing](https://github.com/David-H-27/sales-data-cleaning)
 
-- Data cleaning and missing value treatment.
-- Recovery of malformed records and data validation.
-- Outlier detection using the IQR method.
-- Development of modular preprocessing functions.
+**Python | Pandas | NumPy | Jupyter Notebook**
+
+- Recovery of 1,315 malformed records, preserving all 2,823 original observations.
+- Data quality assessment, missing value treatment and statistical outlier detection.
+- Identification of numerical inconsistencies and recalculation of 1,304 unit prices.
+- Development and validation of a reusable automated preprocessing pipeline.
 
 ### Employee Churn Analysis
 **Python | Scikit-learn | Machine Learning**
